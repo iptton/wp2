@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>确认订单</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      body {
+        font-family: "Noto Sans SC", "Noto Serif SC", sans-serif;
+      }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#11d493",
+              "background-light": "#f6f8f7",
+              "background-dark": "#10221c",
+            },
+            fontFamily: {
+              "display": ["Noto Serif SC", "Noto Serif", "serif"],
+              "sans": ["Noto Sans SC", "Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<div class="w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-200/50 dark:border-white/10">
+<div class="px-4 md:px-8 lg:px-10 flex flex-1 justify-center">
+<div class="layout-content-container flex flex-col w-full max-w-7xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap py-3">
+<div class="flex items-center gap-4 text-gray-800 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-gray-800 dark:text-white text-xl font-bold font-display leading-tight tracking-[-0.015em]">道 • 商城</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<div class="hidden md:flex items-center gap-8">
+<a class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">首页</a>
+<a class="text-primary text-sm font-medium leading-normal" href="#">商城</a>
+<a class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">道家文化</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-xl">person</span>
+</button>
+</div>
+</div>
+</header>
+</div>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="w-full flex justify-center py-8 px-4 md:px-8 lg:px-10">
+<div class="flex flex-col w-full max-w-7xl">
+<!-- Breadcrumbs & Page Heading -->
+<div class="mb-8">
+<div class="flex flex-wrap gap-2 text-sm text-gray-500 dark:text-gray-400">
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">首页</a>
+<span>/</span>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">商城</a>
+<span>/</span>
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">购物车</a>
+<span>/</span>
+<span class="text-gray-800 dark:text-white font-medium">确认订单</span>
+</div>
+<div class="flex flex-wrap justify-between gap-3 pt-4">
+<p class="text-gray-900 dark:text-white text-4xl font-black font-display leading-tight tracking-[-0.033em] min-w-72">确认订单</p>
+</div>
+</div>
+<!-- Two-column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
+<!-- Left Column (Order Details) -->
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- Shipping Address Card -->
+<div>
+<h2 class="text-gray-800 dark:text-white text-[22px] font-bold font-display leading-tight tracking-[-0.015em] pb-4">收货地址</h2>
+<div class="bg-white dark:bg-black/20 p-6 rounded-xl border border-gray-200/80 dark:border-white/10">
+<div class="flex flex-col sm:flex-row items-start sm:items-stretch justify-between gap-4">
+<div class="flex flex-col gap-2">
+<p class="text-primary text-sm font-medium leading-normal">默认地址</p>
+<p class="text-gray-900 dark:text-white text-base font-bold leading-tight">张三 138****1234</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">北京市东城区景山前街4号 故宫博物院</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary hover:bg-primary/30 text-sm font-bold leading-normal w-fit transition-colors">
+<span class="truncate">切换地址</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item List -->
+<div>
+<h2 class="text-gray-800 dark:text-white text-[22px] font-bold font-display leading-tight tracking-[-0.015em] pb-4">商品清单</h2>
+<div class="flex flex-col bg-white dark:bg-black/20 rounded-xl border border-gray-200/80 dark:border-white/10">
+<!-- Table Header -->
+<div class="hidden md:grid grid-cols-12 gap-4 px-6 py-3 border-b border-gray-200/80 dark:border-white/10">
+<div class="col-span-6 text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">商品信息</div>
+<div class="col-span-2 text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider text-right">单价</div>
+<div class="col-span-2 text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider text-center">数量</div>
+<div class="col-span-2 text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider text-right">小计</div>
+</div>
+<!-- Item Row 1 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-6 border-b border-gray-200/80 dark:border-white/10">
+<div class="md:col-span-6 flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 bg-gray-100 dark:bg-white/10" data-alt="Handmade Ceramic Tea Cup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAIz2GRtKCmtbWk4dx6AbJT9kcGWpNEkr4AOPzh-8IVH2-UcUsnm7ojXJP-ZCYxqZZwmfGRj_qn66IDSLHaMit8x485mJyb-6BQxUUCB3OdEmHzT4srbtqIVw8A1QwGvVTZXx5INB7hKwp6-bZyq7qBCYzZIEplqIJ82eDTm-w8OI52rwLlES7mGqJ7D24j3SiJwOIZ-dXOXGdOHgs_u_uOqjEPcpKm78QCyQUAFb8FPV9D01_1i4OpoFiiH2YobKrdaELg_rbXmfR9");'></div>
+<div>
+<p class="font-bold text-gray-800 dark:text-white">手作汝窑茶杯</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">颜色: 天青</p>
+</div>
+</div>
+<div class="md:col-span-2 text-gray-700 dark:text-gray-300 md:text-right">¥120.00</div>
+<div class="md:col-span-2 flex items-center md:justify-center">
+<div class="flex items-center border border-gray-300 dark:border-gray-600 rounded-md">
+<button class="px-2 py-1 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">-</button>
+<input class="w-10 text-center bg-transparent border-x border-gray-300 dark:border-gray-600 focus:ring-0 focus:border-primary" type="text" value="1"/>
+<button class="px-2 py-1 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">+</button>
+</div>
+</div>
+<div class="md:col-span-2 text-gray-800 dark:text-white font-bold md:text-right">¥120.00</div>
+</div>
+<!-- Item Row 2 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-6">
+<div class="md:col-span-6 flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16 bg-gray-100 dark:bg-white/10" data-alt="Sandalwood Incense Sticks" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCcZZQh1iI9YdpHAlF7mkZ4M5sD9QHBKx1iRNM8JSITyGnNhXg5XtEkby02eLAjZAEFtTSdXORFzP2U-EVZhgcguTn3kyPpPQ1pdIBUUibIiFE1OW9DwOKJC2L7MpdvTWqX61iEKe1h8vuamwdv-GF0xW-NtZ21wCQsHbUxNfN5GzeXxV4Gje529iJxbd-pE7tucuFe62crGQhpqFmGrPGrh8y-IfWZBrOdURfeAsjE9aLxI7BQXKwk9n8HOZFLaMaCo7Lc7pEs9H8v");'></div>
+<div>
+<p class="font-bold text-gray-800 dark:text-white">老山檀香线香</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">规格: 20g</p>
+</div>
+</div>
+<div class="md:col-span-2 text-gray-700 dark:text-gray-300 md:text-right">¥88.00</div>
+<div class="md:col-span-2 flex items-center md:justify-center">
+<div class="flex items-center border border-gray-300 dark:border-gray-600 rounded-md">
+<button class="px-2 py-1 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">-</button>
+<input class="w-10 text-center bg-transparent border-x border-gray-300 dark:border-gray-600 focus:ring-0 focus:border-primary" type="text" value="2"/>
+<button class="px-2 py-1 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700">+</button>
+</div>
+</div>
+<div class="md:col-span-2 text-gray-800 dark:text-white font-bold md:text-right">¥176.00</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (Summary & Action) -->
+<div class="lg:col-span-1">
+<div class="sticky top-24 flex flex-col gap-6">
+<!-- Order Summary Card -->
+<div class="bg-white dark:bg-black/20 p-6 rounded-xl border border-gray-200/80 dark:border-white/10 flex flex-col gap-4">
+<h3 class="text-lg font-bold font-display text-gray-800 dark:text-white">订单总览</h3>
+<div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+<span>商品总价</span>
+<span>¥296.00</span>
+</div>
+<div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+<span>运费</span>
+<span>¥0.00</span>
+</div>
+<div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+<span>优惠</span>
+<span>- ¥0.00</span>
+</div>
+<div class="border-t border-gray-200/80 dark:border-white/10 my-2"></div>
+<div class="flex justify-between items-baseline">
+<span class="font-bold text-gray-800 dark:text-white">应付总额</span>
+<span class="text-2xl font-bold text-primary">¥296.00</span>
+</div>
+</div>
+<!-- Payment Method -->
+<div class="bg-white dark:bg-black/20 p-6 rounded-xl border border-gray-200/80 dark:border-white/10 flex flex-col gap-4">
+<h3 class="text-lg font-bold font-display text-gray-800 dark:text-white">支付方式</h3>
+<div class="flex flex-col gap-3">
+<label class="flex items-center justify-between p-3 border rounded-lg cursor-pointer border-primary bg-primary/10 dark:bg-primary/20">
+<span class="font-medium text-gray-800 dark:text-white">支付宝</span>
+<input checked="" class="form-radio text-primary focus:ring-primary/50" name="payment" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-3 border rounded-lg cursor-pointer border-gray-300 dark:border-gray-600 hover:border-primary dark:hover:border-primary">
+<span class="font-medium text-gray-800 dark:text-white">微信支付</span>
+<input class="form-radio text-primary focus:ring-primary/50" name="payment" type="radio"/>
+</label>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-6 bg-primary text-background-dark text-base font-bold hover:bg-primary/90 transition-colors">
+<span class="truncate">提交订单</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

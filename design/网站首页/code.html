@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>道 - Taoist Culture &amp; Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#b89b72", 
+              "background-light": "#f5f5f1",
+              "background-dark": "#1a1a1a",
+              "surface-dark": "#2a2a2a",
+              "text-light-primary": "#1a1a1a",
+              "text-dark-primary": "#f5f5f1",
+              "text-light-secondary": "#3a4d6f",
+              "text-dark-secondary": "#a9b4c8",
+              "accent-indigo": "#3A4D6F",
+            },
+            fontFamily: {
+              "display": ["Noto Serif", "serif"],
+              "sans": ["Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center">
+<div class="layout-content-container flex w-full flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-black/10 dark:border-white/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 sm:px-8 lg:px-16 py-3 font-display">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-text-light-primary dark:text-text-dark-primary">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold leading-tight tracking-[-0.015em]">道</h1>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Culture</a>
+<a class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">Community</a>
+<a class="text-text-light-primary dark:text-text-dark-primary text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary transition-colors" href="#">About Us</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-2 sm:gap-4">
+<label class="hidden sm:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-light-secondary dark:text-text-dark-secondary flex border border-r-0 border-black/10 dark:border-white/10 bg-transparent items-center justify-center pl-3 rounded-l-lg">
+<span class="material-symbols-outlined" style="font-size: 20px;">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light-primary dark:text-text-dark-primary focus:outline-none focus:ring-1 focus:ring-primary border border-l-0 border-black/10 dark:border-white/10 bg-transparent h-full placeholder:text-text-light-secondary dark:placeholder:text-text-dark-secondary px-4 rounded-l-none text-sm font-normal leading-normal font-sans" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 border border-black/10 dark:border-white/10 text-text-light-primary dark:text-text-dark-primary hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 border border-black/10 dark:border-white/10 text-text-light-primary dark:text-text-dark-primary hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Carousel -->
+<section class="w-full flex justify-center py-5">
+<div class="w-full max-w-6xl px-4">
+<div class="relative flex overflow-hidden rounded-xl">
+<div class="flex w-full items-stretch">
+<div class="flex h-full w-full flex-1 flex-col gap-4 rounded-lg bg-surface-dark shadow-lg min-w-full">
+<div class="w-full bg-center bg-no-repeat aspect-[2.5/1] bg-cover rounded-lg flex flex-col justify-end p-12" data-alt="Misty mountains at dawn with a single boat on a calm river, representing the harmony of nature." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA67M_vnuB0az1NSONf2gRhRLh5wLLc3ikdWZvobvOxMSOYBWgfeTfk1BLFWW2uLyCicbpXwd3Sl0aqlhczt06Mbhg8dUGo46IbLwjWFK_uFesr0dX33UCZCnEDYLeWwjW3MmOyjH1ii8opqdhZTUBHMakB0UN5XM278bP1CN5W4JdEu__059cW9_E5iNXcJERosnElWKSZ2ILyO7F1UlXW9xY909TkzB6Qg4sn-dv-c6VpDXpZBghY9zEZmDF410pEaB7XesdIilt4");'>
+<div class="bg-black/30 backdrop-blur-sm p-6 rounded-lg max-w-md">
+<h2 class="text-white text-3xl md:text-4xl font-bold leading-tight tracking-tight font-display">The Way of Nature</h2>
+<p class="text-gray-200 text-base md:text-lg font-normal leading-normal mt-2 font-sans">Embrace the harmony of the natural world and discover tranquility within.</p>
+<button class="flex mt-6 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate font-sans">Explore More</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- This example shows one slide. Add more slides inside the flex container and use JS for carousel functionality -->
+</div>
+</div>
+</section>
+<!-- SectionHeader: Culture Recommendations -->
+<div class="w-full flex justify-center pt-10">
+<div class="w-full max-w-6xl px-4">
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-3xl font-bold leading-tight tracking-tight font-display px-4 pb-3 pt-5 border-b border-black/10 dark:border-white/10">文化推荐 (Culture Recommendations)</h2>
+</div>
+</div>
+<!-- ImageGrid: Culture Recommendations -->
+<div class="w-full flex justify-center py-5">
+<div class="w-full max-w-6xl px-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden shadow-md">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="A person in flowing robes meditating on a rock by a waterfall, representing effortless action." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUtv30kATsAGar1Q03Ex8eqeHacGPFNtK-2n18qpxutgV09D_URlcpsBkX2jqMdTC8DBfuXGP6-onbI8DFt0lZ304xul3Grc0XVts_mwN_kaehuea0Lqkx73ZtRvx_veHcySvomsE33gLDjGRA_BVFOw6UUCNhvUE8GlmeUCKBNn-i62n4Gei9UfegM95pUGdDzVMHm4e_t2wGBX79UsH-T4p6_GQGCBHh5J104a2x3Oe0W5Pls43Evrl3sIVZDR68lSaRj_ZfRPQO");'></div>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-display">Philosophy of Wu Wei</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal font-sans">Discover the art of effortless action.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden shadow-md">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="A wise, old Asian man with a long beard, depicted in a classical ink wash painting style." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA53U6w_7qicDuz1_W6hO1FVEQ0K01XsvllqrzqeBYpPAR2GFzbQG5_M8EUosklL9L4Ny-LJU5qDYUot9v9RTTD4pCcZMkCWK4gcmW-tP3mWRpC_AKDqS8GJWXLHYAXcdsWRWmo-GM5_onA06OmAK07u1Q43wAe9cw6KmqhLmLocZIqnIOv6Qxi8M7kquc0sHLna_TecaO28Q5ilnlraCxtKvOwjIxkhkeODEdqvxmK_Y8wah__kjXqaER7PxuqBnyzb5Zief6q0TtO");'></div>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-display">The Story of Laozi</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal font-sans">Learn about the ancient sage.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden shadow-md">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="Close-up of a hand holding a brush, writing a Chinese character on rice paper." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgDb0S27YAjsI-l9DTfVFG7puBC6drxxLDoDh8TEfvibgY7FJ_dDj3K2t2qQj5NnBXGGRmwE_Gnh2CWO5scuvyN_c6aroL4x97hdjADA2jT7YhWB5XzA7JHWAztHxC_XZUfUz1VzOouJknYaTrRPVDDlfhbHDB-iiCgfeIIvZ3pVuHrSsyW-5sjIn9o_o_fZYGGHyopsxVWuHc78BaHYKw2QSBVmUfxjSDpMwUOEMEzJuFI7cPMC1lKR9xqkKgbEDhzw1EZhP0CNI-");'></div>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-display">The Art of Calligraphy</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal font-sans">The meditative flow of ink on paper.</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl overflow-hidden shadow-md">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="A serene scene with smooth stones stacked in balance by a tranquil lake." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpDKpbYcNg5jZkF6GZGDXQw-dQS9t6V6jywe12dm7kZjTfJlNiaMpJWtHqTD7HjBi-DReeLSYudssUWA4i3NIe2Ukz_ged0F8KZzccPs-_lz5Xx2yL237xGxi9dLUnPtAz82Mew1S83zEo-zrKl7p8iNNpn3AX_EDkZCsM__9xaSdBSGX2F7w8VyJKs6MznFtj4wZC_a-Dmzdb7hV7lYIpBxW7oFKE-fpknxRgNXfIaTV_9OUxQ7I15gnNld-pu7BNXG3HjQ8_mEbp");'></div>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-display">Taoist Meditation Guide</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-normal leading-normal font-sans">Find inner peace and tranquility.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Call-to-Action Section -->
+<section class="w-full flex justify-center py-10 my-10 bg-black/5 dark:bg-white/5">
+<div class="w-full max-w-6xl px-4 text-center">
+<h3 class="text-3xl font-bold font-display text-text-light-primary dark:text-text-dark-primary">Explore Our Philosophy</h3>
+<p class="mt-2 text-lg text-text-light-secondary dark:text-text-dark-secondary max-w-2xl mx-auto font-sans">Delve into the timeless wisdom of Tao. Understand the principles of balance, harmony, and living in accordance with the natural flow of the universe.</p>
+<button class="mt-8 flex mx-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-8 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate font-sans">Begin Your Journey</span>
+</button>
+</div>
+</section>
+<!-- SectionHeader: New Arrivals -->
+<div class="w-full flex justify-center">
+<div class="w-full max-w-6xl px-4">
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-3xl font-bold leading-tight tracking-tight font-display px-4 pb-3 pt-5 border-b border-black/10 dark:border-white/10">新品上架 (New Arrivals)</h2>
+</div>
+</div>
+<!-- Product Grid (modified from ImageGrid) -->
+<div class="w-full flex justify-center py-5">
+<div class="w-full max-w-6xl px-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-4">
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl overflow-hidden shadow-md relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="An elegant, minimalist ceramic tea set with a small teapot and two cups on a wooden tray." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7EX25m2j-FnMgJfq3Le0iF4CWnHo-fs0dIxZ7MtdoWX7Ah3W4U_bn0afL-iohsjAOFXaerzLdffx83lbfjhspzyZIRV3f_oy1BnE3aW6m_wRiFovsXgWGUln7xIi8N54-V2An0P4XV0gcgLyE3dMsEwEcRbFsehVrV16PKpwAUe_9IWZqqh3CBbVwIzYk7PmRfWB3r3UI5LmG3oB3NQk605S7JfKdA5kQcayxDk-bMDDez3U3zOxbY2zH3zuKn_O0_e4Jgh1F1fB9");'></div>
+<button class="absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 rounded-full bg-primary text-background-dark opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg hover:scale-110">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-sans">Ceramic Tea Set</p>
+<p class="text-primary text-base font-semibold leading-normal font-sans">$45.00</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl overflow-hidden shadow-md relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="A dark blue, round meditation cushion made of natural fabric, placed on a wooden floor." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDphA0jzkBQlAEvNR35B8XJiVY0Mr8I_qoY2eX3bk24_6baqXbSdaTEoElH-eZB9aMqnNeM83GyUOtfqh3hcSa37-b2wnwVxmJTq0obuF5018NBlHBY3zhTPWbjRufHjk00DOT-hBg56EOCudTwwQ8Q5IYewXQBwSDMfa7tuC8E0f8PTT6cMZLubbIuF6wsPgtLE6UvS6zRqw3BSz2_M2-3_EPfRYPNani2szVPo9XQ-Xk53VL9X5364Nn0UOB_KyuXb4tcAwEd-u4k");'></div>
+<button class="absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 rounded-full bg-primary text-background-dark opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg hover:scale-110">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-sans">Meditation Cushion</p>
+<p class="text-primary text-base font-semibold leading-normal font-sans">$60.00</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl overflow-hidden shadow-md relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="A vertical calligraphic scroll hanging on a wall, featuring a single, powerful Chinese character." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWtwW_AjdqFsHPzgEjfPpSuaFEFiNhNUf1k9t8EjbWz0M-JofcYfA4FJNqZ9M7LHe8ivyW_OxVki1J4HvYf6yJkLmqt7FREjDrbEH-aOddFEFDWSHpipZIgtzOYlUh_dEYZqJ-O372EyWWpiGzauCk95O8UXeR1J6_kW-dZeCh2fXs5MIUwXtRd3B5mDflfmT-o2SLVQfG1O4BJNC-mfb_7xAbKc0MnQmxJjdGesKvT4kyTIIM9Meuw0pQXrDxlDVxkBit6hflfJKt");'></div>
+<button class="absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 rounded-full bg-primary text-background-dark opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg hover:scale-110">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-sans">Calligraphic Scroll</p>
+<p class="text-primary text-base font-semibold leading-normal font-sans">$120.00</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl overflow-hidden shadow-md relative">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 ease-in-out group-hover:scale-105" data-alt="Smoke gracefully rising from a stick of natural incense in a simple ceramic holder." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhUy9EClh8zuyAjmORTe2Eh7EeS5g0O-Y78OAJujUnauW4-yWF_lhWhE-v0bkVhd7CHPkI8p7JHxbN9Zzk64yrITSTQ2EfhASwpJfwKrwjhe4vWkADwpSKjUf1Hkc6qH5ydpxPSJEkqlPnl1cxDrz28bxQFqzCjTGnJwYkqkyRxjuyap3PUTiyUAMYnI2uOglqNOjwFAeTHUKFFoDEK0_LGQBbwKokzt9xBC3YCEhqo5Ry2xxo4Xw2w3E0MImgMWTAmGSrTIqCA2Xr");'></div>
+<button class="absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 rounded-full bg-primary text-background-dark opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-lg hover:scale-110">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+<div>
+<p class="text-text-light-primary dark:text-text-dark-primary text-lg font-medium leading-normal font-sans">Natural Incense</p>
+<p class="text-primary text-base font-semibold leading-normal font-sans">$15.00</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-black/5 dark:bg-white/5 mt-20">
+<div class="max-w-6xl mx-auto px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-4 text-text-light-primary dark:text-text-dark-primary">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] font-display">道</h2>
+</div>
+<p class="mt-4 text-sm text-text-light-secondary dark:text-text-dark-secondary max-w-sm font-sans">Embracing the path of balance and harmony. A curated space for cultural exploration and mindful living.</p>
+</div>
+<div>
+<h3 class="font-bold text-text-light-primary dark:text-text-dark-primary font-display">Explore</h3>
+<ul class="mt-4 space-y-2 text-sm font-sans">
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">Community Forum</a></li>
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">Articles</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-bold text-text-light-primary dark:text-text-dark-primary font-display">Support</h3>
+<ul class="mt-4 space-y-2 text-sm font-sans">
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">FAQ</a></li>
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="text-text-light-secondary dark:text-text-dark-secondary hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-12 border-t border-black/10 dark:border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-sm text-text-light-secondary dark:text-text-dark-secondary font-sans">
+<p>© 2024 道 • All Rights Reserved.</p>
+<div class="flex space-x-4 mt-4 sm:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

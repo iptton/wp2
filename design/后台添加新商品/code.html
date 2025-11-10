@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - Add New Product</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#11d493",
+            "background-light": "#f6f8f7",
+            "background-dark": "#10221c",
+          },
+          fontFamily: {
+            "display": ["Noto Serif", "serif"],
+            "sans": ["Noto Sans", "sans-serif"],
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-row min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 bg-[#11221c] flex-shrink-0">
+<div class="flex h-full min-h-[700px] flex-col justify-between p-4">
+<div class="flex flex-col gap-4">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Admin user avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAga_pBz6__M8rd-ieiobpygHnHf1T35ZNlxOsRpvipAEc7sqWFV2866R7Qj6p8Fg8rEzzawsqvI5z1rfuVBTz0Yt3S40m1Jyv887tGzGkATq4HYoiAasqGmc9lR-wFoLT7FcgWfKq_z__-EynC6delcV0dqM3mAua-V0I9R9SJfMQcerkvmvSMthmXefye8ecc2ndRgrQHT57BjUXlDVoxKSqdDahvoOlWd0bVUSnEUHtthDMpqZ43HIL5Sci1qwcelo0MPOM846z9");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Admin</h1>
+<p class="text-[#92c9b7] text-sm font-normal leading-normal">admin@tao.com</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 mt-4">
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">dashboard</span>
+<p class="text-white text-sm font-medium leading-normal">Dashboard</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">shopping_cart</span>
+<p class="text-white text-sm font-medium leading-normal">Orders</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px] font-bold">inventory_2</span>
+<p class="text-white text-sm font-medium leading-normal">Products</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">group</span>
+<p class="text-white text-sm font-medium leading-normal">Customers</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">bar_chart</span>
+<p class="text-white text-sm font-medium leading-normal">Analytics</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">settings</span>
+<p class="text-white text-sm font-medium leading-normal">Settings</p>
+</div>
+<div class="flex items-center gap-3 px-3 py-2 cursor-pointer rounded-lg hover:bg-[#23483c]">
+<span class="material-symbols-outlined text-white text-[24px]">logout</span>
+<p class="text-white text-sm font-medium leading-normal">Log Out</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-center gap-3 mb-8">
+<p class="text-white text-4xl font-display font-black leading-tight tracking-[-0.033em]">Add New Product (新增商品)</p>
+</div>
+<!-- Form Layout -->
+<div class="grid grid-cols-3 gap-8">
+<!-- Left Column: Form Fields -->
+<div class="col-span-3 lg:col-span-2 flex flex-col gap-6">
+<!-- Section 1: Basic Information -->
+<div class="bg-[#11221c] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold font-display leading-tight tracking-[-0.015em] mb-4">Basic Information</h3>
+<div class="flex flex-col gap-6">
+<!-- Product Name -->
+<label class="flex flex-col">
+<p class="text-white text-base font-medium leading-normal pb-2">Product Name (商品名称) *</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#326755] bg-[#19332b] focus:border-primary h-14 placeholder:text-[#92c9b7] p-[15px] text-base font-normal leading-normal" placeholder="Enter product name" value=""/>
+</label>
+<!-- Product Category -->
+<label class="flex flex-col">
+<p class="text-white text-base font-medium leading-normal pb-2">Product Category (商品类别) *</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#326755] bg-[#19332b] focus:border-primary h-14 placeholder:text-[#92c9b7] p-[15px] text-base font-normal leading-normal appearance-none bg-no-repeat bg-right-4" style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(146,201,183)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M215.39 92.94a8 8 0 0 0-11.31 0L128 169.37 51.92 93.29a8 8 0 1 0-11.31 11.32l82.05 82.05a8 8 0 0 0 11.32 0l81.41-81.41a8 8 0 0 0 0-11.31Z%27%3e%3c/path%3e%3c/svg%3e');">
+<option>Select a category</option>
+<option>Books (书籍)</option>
+<option>Apparel (服饰)</option>
+<option>Incense (香品)</option>
+<option>Accessories (配饰)</option>
+</select>
+</label>
+</div>
+</div>
+<!-- Section 2: Pricing & Inventory -->
+<div class="bg-[#11221c] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold font-display leading-tight tracking-[-0.015em] mb-4">Pricing &amp; Inventory</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Price -->
+<label class="flex flex-col">
+<p class="text-white text-base font-medium leading-normal pb-2">Price (价格) *</p>
+<div class="relative">
+<span class="absolute inset-y-0 left-0 flex items-center pl-4 text-[#92c9b7]">$</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#326755] bg-[#19332b] focus:border-primary h-14 placeholder:text-[#92c9b7] pl-8 pr-4 py-[15px] text-base font-normal leading-normal" placeholder="0.00" type="number" value=""/>
+</div>
+</label>
+<!-- Stock Quantity -->
+<label class="flex flex-col">
+<p class="text-white text-base font-medium leading-normal pb-2">Stock Quantity (库存) *</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#326755] bg-[#19332b] focus:border-primary h-14 placeholder:text-[#92c9b7] p-[15px] text-base font-normal leading-normal" placeholder="Enter stock quantity" type="number" value=""/>
+</label>
+</div>
+</div>
+<!-- Section 4: Detailed Description -->
+<div class="bg-[#11221c] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold font-display leading-tight tracking-[-0.015em] mb-4">Detailed Description (详细描述)</h3>
+<div class="flex flex-col">
+<p class="text-white text-base font-medium leading-normal pb-2">Product Details</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#326755] bg-[#19332b] focus:border-primary h-48 placeholder:text-[#92c9b7] p-[15px] text-base font-normal leading-normal" placeholder="Provide a detailed description of the product..."></textarea>
+</div>
+</div>
+</div>
+<!-- Right Column: Media & Actions -->
+<div class="col-span-3 lg:col-span-1 flex flex-col gap-6">
+<!-- Section 3: Product Media -->
+<div class="bg-[#11221c] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold font-display leading-tight tracking-[-0.015em] mb-4">Product Media</h3>
+<div class="flex flex-col items-center justify-center p-6 border-2 border-dashed border-[#326755] rounded-lg text-center cursor-pointer hover:bg-[#19332b] transition-colors">
+<span class="material-symbols-outlined text-primary text-5xl">cloud_upload</span>
+<p class="text-white mt-2">Drag &amp; drop files here</p>
+<p class="text-[#92c9b7] text-sm">or click to browse</p>
+<input class="hidden" multiple="" type="file"/>
+</div>
+<div class="mt-4 grid grid-cols-3 gap-2">
+<div class="relative group">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Uploaded product image thumbnail 1" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJXsqACcT9qLgUu7VdVFfVOgnpBhmmJoar7NlfQPgRJ9SOhC8vZrhSjhflVyOyBYyAAt5Op3WcHm0cciwjH7IeBVFUbEoFO6HLFatHEoZZdtfuKbkfmlWMjJupRcJnaluln_wJ5yoFjc35TfJnvY83_0TGzOW_IkUVHaXHNL-AlWd3zehrLfl0AKMWoflmN5NqF8QoNjjVF01y0jhXQPLnVZVmSZDHBuWCV-AmLW3OuyuTQ62v0heVYet5dUCrKxCrlhSBEtfLqIF2");'></div>
+<button class="absolute top-1 right-1 bg-black/50 rounded-full p-1 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<div class="relative group">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Uploaded product image thumbnail 2" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSgJw6x6UptfXNy4oC9KwlcKAFer0ZOseI5kd4wGPdk-ji6y-yiJX96GYi3eR6rslT3tnE_9jjb4treGfOo14IDYrXaSOGYrIIHIeZISufiOtsGUQL7Q2pdJ9HYRkZERquhZHFyk5cquZ2amUqmWd86J16MZmfAFgdXGL4ppaX2yZ30O95c0t6JrB0y4cdoZ6A4pJjA0MFhsU2XrnujajBDTR7Ks0oGvVwnl6Z_lTPkkBsjfSVq_AmHn7752vk3nPPioazyPEsmjKw");'></div>
+<button class="absolute top-1 right-1 bg-black/50 rounded-full p-1 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Status -->
+<div class="bg-[#11221c] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold font-display leading-tight tracking-[-0.015em] mb-4">Status</h3>
+<div class="flex items-center justify-between">
+<p class="text-white text-base font-medium">Visible on Storefront</p>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-[#19332b] peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 5: Actions -->
+<div class="mt-8 flex justify-end gap-4">
+<button class="px-6 py-3 rounded-lg text-white font-semibold bg-[#23483c] hover:bg-[#326755] transition-colors">
+              Cancel (取消)
+            </button>
+<button class="px-6 py-3 rounded-lg text-background-dark font-semibold bg-primary hover:bg-primary/90 transition-colors">
+              Publish Product (发布商品)
+            </button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

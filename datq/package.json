@@ -1,0 +1,25 @@
+{
+  "name": "shopify-to-wordpress",
+  "version": "1.0.0",
+  "description": "Shopify 到 WordPress 迁移工具",
+  "scripts": {
+    "download-images": "node download-images.js",
+    "convert-products": "node convert-products.js",
+    "convert-blog": "node convert-blog.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "fs-extra": "^11.1.1",
+    "xml2js": "^0.6.2"
+  },
+  "keywords": [
+    "shopify",
+    "wordpress",
+    "migration",
+    "woocommerce"
+  ],
+  "author": "",
+  "license": "MIT"
+}

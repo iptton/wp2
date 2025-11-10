@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Details - Taoist Culture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d493",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221c",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-sans">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar Start -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-black/10 dark:border-white/10 px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-slate-800 dark:text-white">
+<div class="size-6">
+<svg class="text-primary" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-800 dark:text-white text-lg font-bold font-display leading-tight tracking-[-0.015em]">Taoist Culture</h2>
+</div>
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-slate-900 dark:text-white text-sm font-medium leading-normal" href="#">Shop</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal" href="#">Philosophy</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal" href="#">Community</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal" href="#">About</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4">
+<div class="hidden md:flex gap-2">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-black/5 dark:bg-white/10 text-slate-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-black/5 dark:bg-white/10 text-slate-800 dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8jluVGWXAU759p1W3sXVAuEKpEjDals8Cqxv89-EIYXSQ1kRl4seQRVp9bhkRP4uY6AtjBXiB3R5BNESDeyXKbTk0wSSmwBu8pscQgJD-iYWpEg2qczeFHZRblnr8Fr2XZSqO9phbWT1aglci3StLpvKyJIn2LiONlrW9IQBEpYDrxlyBWKnTKq-dniS5ITp4RYh030Wh1XHtJIoVE067LU0z8QTeJcf_labakOVTLCt9ya3tDcV0T6Ufz8AkhO_vBob_t952NDX2");'></div>
+</div>
+</header>
+<!-- TopNavBar End -->
+<main class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-[1280px] flex-1">
+<!-- Breadcrumbs Start -->
+<div class="flex flex-wrap gap-2 p-4">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal" href="#">Home</a>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">/</span>
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal" href="#">Incense Burners</a>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">/</span>
+<span class="text-slate-800 dark:text-white text-sm font-medium leading-normal">Cloud Ascend Burner</span>
+</div>
+<!-- Breadcrumbs End -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 mt-8">
+<!-- Image Gallery -->
+<div class="flex flex-col gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Main view of a handcrafted purple clay incense burner with smoke flowing downwards like a waterfall" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCy3G1jxUM9kdOc1uJ25MXQrEW0d9TubgnVWGbua9JfZSzLUBLK68I7V9a8_9C__zRG9l6z2Sl4c2PSEJPC_JvSKdvBxgnbZ9MpJj7thFH-Fk6v52a6lbq4Au_tKQd-rVeLf5fz3OsNTzeHebLT-KDNAV7clW2cHYMhiXPORqOGq2RbQZM64wJexiDsFbYnRjn5eP1T1HTMFc_Hu5946p95eVd3DiXts8tMVwdqYzZvTEksD-8IEW3_yigumzLKaV2ZZUTZQJB3JPqk");'></div>
+<div class="grid grid-cols-5 gap-4">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg border-2 border-primary" data-alt="Incense burner from a side angle" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNK39SobKvnSQ4aVSF_I0ajJWNt0LSmhT2vwAmze_Xpfh8TiMDMQuGGvlb3Zj-lmLJB7TpBYkrdoy0oTBuOPdLiSepl8IzuTobYnxFYHlN_tBWoBlpwpcDkHJ0syxZOcz4CzTONlxiP1gbxZIHTwHx3XwXDqGCbGAwlSh3OathEsDYktw1_F_Tlc7d4OccnUp-NhF5l8kQ11ncNUQrEys0T_e3E0WZk0rwgqKIEIuR3XVreIh97FlOms9rZYQIYukMIxqZ9ku1e3wP");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Close-up of the clay texture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-GqfJ_wIhT_Wn1coPoIRLpYFPwT23Ge7IS8daB-55eAH3HAarc9PqwduA_VnTAs1FxJd_9x5R_0Wu5FzZ5zyrXqxSJBHLGUfvbpLSagYVqoHQYL6yvkFEv4rU6fjZpGGYlsTRC12C9BCHgtIC75TRxe-i7bEl49PFJ9uxn41lNmfPioL6XWPaacWPzUOh37fEK7nrZrHCG913jCMbopyHwfgalR9pP_i_85dUdkPZvuMix0pPbIJPUGovGPSTTnxkaqLQGoHixOsy");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Top-down view of the incense holder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFK64U8xyO0Nxm4tn-BapdBZNino6Y9dnJd7J6uu4hWBUHyl0ojCqQkvwTESDuOHNf5Z60vCb_nc-VKpavBzMRZcweDlh8-otDV_OD25E1jFRuJdgGZYEjYBFPtVJ2Qgj5oCsq_VT3sByXgtOifQWCn67Krx3ROUQ-92ZZXXPi0zEpdfyOYiRAHckXER5GXk7qOu1h626xygd4KsPAQFh-luOdn2crYbvd6HrbFc-d1L6LELK5ZYGD7tN0IsMh92GZ2lCnMsdOvqYU");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="Incense burner in a serene home setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANCNfNNl_APxNG2nA-s7XYtqfYDxA31HbNQPr8lMZMEzHxvazRou3K-Sze8DDcNOt0A0QgbZh2P4Xpx2J9mdDF08bfRgPryCZSW42LptqGUe6b4scBmZdmu5jXZ9Z6TK1sqF0m10lBTo-zq5e5U6Cc2-a7njcJVrGFbHffxiuhzzkIsbNTOyFzqVc_k9MIfq59OigEZ1fsIGVEBI9r4CeWcYUxoe1mcDRwk8lup_9WURj--6Otjye_EJI_jTfIZzEFSTdg9mOtsxSb");'></div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="The product packaging" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAriIJ-X_SiRPRCPCQ6HUHmtZZypM_SSIfQLVkxUFCglyjMgr9waHlH8zylhEwqNFgXbxRe9-CBQVWiWancosc0viipopojuLDTDD3rlhb6xOi0WtsE6rbF3ljWbqwYEGKlMGo-FJF3POOWa3W0U5CKw_AHH0cPK_QddPWs2TJV_qX0TSdSO_3GkWMYMN2uwzxwlImo5Ji0mQyPj5O8O9lUHaHZQ3lmL6TZT5ssDLaYtaM49PbzadTD7zhxr_SmQ7mZWjjjJhKbO0TS");'></div>
+</div>
+</div>
+<!-- Product Information -->
+<div class="flex flex-col gap-6 py-4">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black font-display leading-tight tracking-tight">Handcrafted Purple Clay 'Flowing Water' Incense Burner</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg font-normal leading-normal">Where fragrant smoke descends like a mountain stream.</p>
+</div>
+<div class="flex items-center gap-4">
+<p class="text-primary text-3xl font-bold font-display">$89.99</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500">star</span>
+<span class="material-symbols-outlined text-yellow-500/50">star</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm ml-1">(12 reviews)</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 border-t border-b border-black/10 dark:border-white/10 py-6">
+<div class="flex items-center gap-4">
+<span class="text-slate-700 dark:text-slate-300 font-medium w-20">Style</span>
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-lg text-sm bg-primary/20 text-primary font-semibold">Mountain</button>
+<button class="px-4 py-2 rounded-lg text-sm bg-black/5 dark:bg-white/10 text-slate-700 dark:text-slate-300 font-medium">River</button>
+<button class="px-4 py-2 rounded-lg text-sm bg-black/5 dark:bg-white/10 text-slate-700 dark:text-slate-300 font-medium">Lotus</button>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<label class="text-slate-700 dark:text-slate-300 font-medium w-20" for="quantity">Quantity</label>
+<div class="flex items-center border border-black/10 dark:border-white/10 rounded-lg">
+<button class="px-3 py-2 text-slate-500 dark:text-slate-400">-</button>
+<input class="w-12 text-center bg-transparent border-x border-black/10 dark:border-white/10 focus:ring-0 focus:outline-none text-slate-800 dark:text-white" id="quantity" type="text" value="1"/>
+<button class="px-3 py-2 text-slate-500 dark:text-slate-400">+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 mt-2">
+<button class="flex-1 flex items-center justify-center gap-2 px-6 py-3 bg-primary text-black font-bold rounded-lg text-base h-12 hover:bg-opacity-90 transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+                                    Add to Cart
+                                </button>
+<button class="flex-1 flex items-center justify-center px-6 py-3 bg-primary/20 text-primary font-bold rounded-lg text-base h-12 hover:bg-primary/30 transition-colors">Buy Now</button>
+</div>
+</div>
+</div>
+<!-- Tabbed Description Section -->
+<div class="mt-16 lg:mt-24 w-full">
+<div class="border-b border-black/10 dark:border-white/10">
+<nav class="flex gap-8 -mb-px">
+<a class="py-4 px-1 border-b-2 border-primary text-primary font-semibold text-base" href="#">Description</a>
+<a class="py-4 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-primary hover:border-primary/50 text-base" href="#">Specifications</a>
+<a class="py-4 px-1 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-primary hover:border-primary/50 text-base" href="#">Reviews (12)</a>
+</nav>
+</div>
+<div class="py-8 prose prose-slate dark:prose-invert max-w-none prose-p:font-sans prose-headings:font-display">
+<h3 class="font-display">The Path of Tranquility</h3>
+<p>Embrace the serene flow of Taoist philosophy with our 'Flowing Water' Incense Burner. Meticulously handcrafted from rare purple clay (Zisha), each piece is a testament to the artisan's skill and dedication. The unique backflow design allows the smoke to cascade downwards, creating a mesmerizing waterfall effect that calms the mind and purifies the space.</p>
+<p>Inspired by the ancient landscapes of Wudang Mountains, the burner is not merely a tool but a centerpiece for meditation, tea ceremonies, or quiet contemplation. Its presence invites a moment of pause, encouraging you to connect with the natural rhythm of life, as advocated by Laozi. Let the fragrant aroma guide you to a state of inner peace and harmony.</p>
+<ul>
+<li>Authentic Zisha clay from Yixing, known for its porous quality.</li>
+<li>Promotes mindfulness and reduces stress.</li>
+<li>A perfect gift for enthusiasts of Eastern philosophy, yoga, and meditation.</li>
+</ul>
+</div>
+</div>
+<!-- Related Products -->
+<div class="mt-16 lg:mt-24 w-full">
+<h2 class="text-3xl font-bold font-display text-slate-900 dark:text-white mb-6">You Might Also Like</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-500" data-alt="A set of premium sandalwood incense sticks" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0Qf0_EF3PPJTZgSsQFGTEV0IJ_FGL_2zPLNYBQfgsFiaNrLkou-Gw-8IsrxZTfx9CNiIw_6B2WHCRaLBCI0vfxgGT8-c-RkIDJiSLF4tcILMiL1KwMuAzC6o4rlxLRuOauNdkz61yzPvAsrsE5tGl-3RV6nq3xRz7TieYdo9wWsI_9SfdtmZt62PxyA3tyXKFWdrYIcp9qBijBqxcuI4bcHRRQex3P2xaHovDy8eMaYij7An91so78MiHzvwNfC2kss7pqge9xosn");'></div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-slate-800 dark:text-white font-semibold">Sandalwood Incense</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">$19.99</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-500" data-alt="A hand-painted ceramic tea set with a teapot and cups" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCaotsO7oukD_fZD2OVBmbIcnI7qF816qeGyk48RlACE1fanP-0vxfAm8tse3jUNSd5y7zT2HOYj0qcrk6yS_lTlvZ9z29e7scGuFEKtuUIIgtIcy81ho_n9oAGTCWml7-tR93OE8EVJLdEcnW4m-bH84Ww1UzRWHSf6tdR_Wgt7EHUjy_bB3i_ktnvGO7NJ7Ajsv-ClNGeENyAKssJ9g8tYCrcPZmwR9nhRnfgOljIwWcvi2awXhQl81lG1NVBW4uxwymXhENic6n4");'></div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-slate-800 dark:text-white font-semibold">Meditation Tea Set</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">$124.50</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-500" data-alt="A stack of classic Taoist texts, including the Tao Te Ching" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfdGfTam-1RFNKWt8TPNH6weM24oNh3paQTm7M5B-W0Fr1X3VFgPaAlWGx7j4w4R_iFlwJpVq_4htBDtp8Nl60hEpc-dlFe7Pigq6x6SxVP6eJHaurXVyuMxgeOaOpg-k9A3KsYkHCjuidQKoc-ENHOPOkqvBIh-tt_MqoOsDxS_2EyEG42c8WzsgvZMODQVBC3aMi-u_yn4aGIwN4aCYX0-BCXbaoR8emqu7tf17Dz4piEdLSRHQYKvRPgpJYEBUfjJtsVpYLVE1W");'></div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-slate-800 dark:text-white font-semibold">Tao Te Ching Scroll</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">$45.00</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-110 transition-transform duration-500" data-alt="Small, smooth zen garden stones stacked in a pile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCToVyUJgOfPCUU9-O55PiFHlDvRJtSTqDYHdF2X4Rg5UvHP_Mw1K1qWBolfUiDzDZaw37N0AmXutRRHnAA7T9Kb6rYY56o6tplLb8P0mGZCSOgdF7EJ21j75h_wXLbm2Xnqg4bHWmQxZxHrKkK0d92E2wCd5e0JdrTdkTmUtjlGOVNJXnlwsXd0RvWaXFr1EQbBznOlBDGe2bABjs7MtvLJWSL8qnIgOfA0KnlwAyIpL6XGoS8wt0i620pSSCUNVtUQDMTX1ATqaUc");'></div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-slate-800 dark:text-white font-semibold">Zen Garden Stones</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">$29.00</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

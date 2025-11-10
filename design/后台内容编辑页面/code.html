@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin - Edit Content</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d493",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221c",
+                        "container-dark": "#11221c",
+                        "field-dark": "#23483c",
+                        "text-muted-dark": "#92c9b7"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex w-64 flex-col bg-background-light dark:bg-container-dark p-4 border-r border-gray-200 dark:border-gray-800">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDYMnTjaPszGMgnLfNJpkxVBZ7KR99dpvDnZqu0mU98C3P3QFJpCpuegp0PT_lK_buVnxguTT2mO73_-dG2CDDIf2qRo_Tak5d4BXSkz0sUT4UWvwTGuYjzR8cDZ96o5BmDNGburBmbyoFZmPaXbY7SFD4dxKzz34jwsQiMtMY0deCnpMfzLvhmJ1-DWCtqYWDL6MDVhOpGyhP_hK6MZcFo2jpecGlduSoMXzUP6Yn-UhG7vk-n_2_xtmD-vnEV0bjFRRRbL-Qq-Mz");'></div>
+<div class="flex flex-col">
+<h1 class="text-gray-900 dark:text-white text-base font-medium leading-normal">管理员</h1>
+<p class="text-gray-500 dark:text-text-muted-dark text-sm font-normal leading-normal">admin@tao.com</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-700 dark:text-white hover:bg-gray-100 dark:hover:bg-field-dark" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">dashboard</span>
+<p class="text-sm font-medium leading-normal">仪表盘</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-200 dark:bg-field-dark text-gray-900 dark:text-white" href="#">
+<span class="material-symbols-outlined text-gray-900 dark:text-white !font-bold" style="font-variation-settings: 'FILL' 1;">article</span>
+<p class="text-sm font-medium leading-normal">内容管理</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-700 dark:text-white hover:bg-gray-100 dark:hover:bg-field-dark" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">storefront</span>
+<p class="text-sm font-medium leading-normal">商品管理</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-700 dark:text-white hover:bg-gray-100 dark:hover:bg-field-dark" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">group</span>
+<p class="text-sm font-medium leading-normal">用户管理</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-700 dark:text-white hover:bg-gray-100 dark:hover:bg-field-dark" href="#">
+<span class="material-symbols-outlined text-gray-700 dark:text-white">settings</span>
+<p class="text-sm font-medium leading-normal">设置</p>
+</a>
+</nav>
+</div>
+<div class="mt-auto">
+<button class="flex w-full min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">返回网站</span>
+</button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col overflow-y-auto">
+<!-- Header Bar -->
+<header class="flex items-center justify-between gap-4 p-4 border-b border-gray-200 dark:border-gray-800 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex flex-wrap justify-between gap-3">
+<p class="text-gray-900 dark:text-white text-2xl font-bold leading-tight tracking-tight">编辑文章</p>
+</div>
+<div class="flex flex-1 gap-3 flex-wrap justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-field-dark text-gray-900 dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">保存草稿</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">更新</span>
+</button>
+</div>
+</header>
+<!-- Two-Column Layout -->
+<div class="flex-1 p-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Left Column (Main Content) -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Title Input -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<label class="flex flex-col w-full">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">文章标题</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-primary border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark h-14 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" value="道德经：宇宙的智慧与和谐"/>
+</label>
+</div>
+<!-- Rich Text Editor -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800 flex-1">
+<label class="flex flex-col min-w-40 h-full flex-1">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">内容</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg flex-col border border-gray-300 dark:border-gray-700">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-t-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-0 border-0 bg-gray-100 dark:bg-field-dark focus:border-0 min-h-72 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" placeholder="开始写作..."></textarea>
+<div class="flex border-t border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark item-center p-2 rounded-b-lg">
+<div class="flex items-center gap-1 flex-1">
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_bold</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_italic</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_underlined</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_list_bulleted</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_list_numbered</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">title</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">link</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">image</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">play_circle</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">code</span></button>
+<button class="flex items-center justify-center p-1.5 rounded hover:bg-gray-200 dark:hover:bg-gray-600"><span class="material-symbols-outlined text-gray-600 dark:text-text-muted-dark text-lg">format_quote</span></button>
+</div>
+</div>
+</div>
+</label>
+</div>
+<!-- Categories & Tags -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<label class="flex flex-col w-full">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">分类目录</p>
+<select class="form-select w-full rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-primary border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark h-14 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal">
+<option>道家经典</option>
+<option>养生智慧</option>
+<option>公告</option>
+</select>
+</label>
+</div>
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<label class="flex flex-col w-full">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">标签</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-primary border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark h-14 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" placeholder="添加标签..." value="道德经, 内丹"/>
+</label>
+</div>
+</div>
+</div>
+<!-- Right Column (Settings & Preview) -->
+<div class="lg:col-span-1 flex flex-col gap-6">
+<!-- Publishing Status -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-3">发布状态</p>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-2"><input checked="" class="form-radio text-primary focus:ring-primary" name="status" type="radio"/><span class="text-gray-700 dark:text-gray-300">已发布</span></label>
+<label class="flex items-center gap-2"><input class="form-radio text-primary focus:ring-primary" name="status" type="radio"/><span class="text-gray-700 dark:text-gray-300">草稿</span></label>
+<label class="flex items-center gap-2"><input class="form-radio text-primary focus:ring-primary" name="status" type="radio"/><span class="text-gray-700 dark:text-gray-300">待审核</span></label>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-2">上次保存: 3分钟前</p>
+</div>
+<!-- Visibility & Date -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<label class="flex flex-col w-full mb-4">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">可见性</p>
+<select class="form-select w-full rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-primary border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark h-14 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal">
+<option>公开</option>
+<option>私密</option>
+</select>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">发布日期</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-primary border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-field-dark h-14 placeholder:text-gray-400 dark:placeholder:text-text-muted-dark p-4 text-base font-normal leading-normal" type="datetime-local"/>
+</label>
+</div>
+<!-- Featured Image -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">特色图片</p>
+<div class="relative w-full h-40 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg flex flex-col items-center justify-center text-center p-4">
+<img class="absolute inset-0 w-full h-full object-cover rounded-lg" data-alt="A tranquil image of a yin-yang symbol made of stones in a zen garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoYLJcz22aeLElWw-_R8cZJ96Bk-KHoKLsCs8UyiC3vJ73-77-rx9zBXYYUk7VtsCEZfm7nz2O1ex6x7lgkFjk95tzrN-4OE253yL0FoEV_CfhDfxDcoZ17gptFaJhqawcVYbP6ZjJcQEs1wZLaeKit8Wp9rk9UuTtyXpRYJAc-jlXzeZm-aKaYmPpt64nILB_vTodOxEil0rarcybuH22hJiqtwHkg3d56tB8nmYjuTAlK7Zf2Ajy888ZM3haTIEMxF7VbmqCDXGB"/>
+<div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-lg">
+<button class="text-white text-sm font-semibold py-2 px-4 bg-white/20 rounded-lg hover:bg-white/30 transition-colors">更换图片</button>
+</div>
+</div>
+</div>
+<!-- Preview -->
+<div class="flex flex-col bg-background-light dark:bg-container-dark p-6 rounded-lg border border-gray-200 dark:border-gray-800">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal pb-2">实时预览</p>
+<div class="w-full aspect-[9/16] bg-gray-100 dark:bg-field-dark rounded-lg border border-gray-300 dark:border-gray-700 p-2 flex items-center justify-center">
+<p class="text-sm text-gray-500 dark:text-gray-400">预览窗口</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
